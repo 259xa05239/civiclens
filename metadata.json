@@ -1,0 +1,6 @@
+{
+  "name": "CivicLens",
+  "description": "Smart civic issue reporting, tracking, and municipal resolution platform.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
